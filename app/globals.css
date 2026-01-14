@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 25% 15%;
+
+    --primary: 162 100% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 198 100% 46%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 255 75% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 210 17% 93%;
+    --muted-foreground: 215 16% 47%;
+
+    --border: 214 15% 88%;
+    --input: 214 15% 88%;
+    --ring: 162 100% 39%;
+
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer utilities {
+  .aurora-bg-subtle {
+    background: linear-gradient(
+      135deg,
+      #FAFBFC 0%,
+      #F0F9FF 50%,
+      #F5F0FF 100%
+    );
+  }
+
+  .aurora-gradient-button {
+    background: linear-gradient(
+      135deg,
+      var(--aurora-purple-500),
+      var(--aurora-blue-500)
+    );
+  }
+}

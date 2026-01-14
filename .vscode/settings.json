@@ -1,0 +1,26 @@
+{
+  // Tailwind CSS настройки
+  "tailwindCSS.experimental.classRegex": [
+    ["cva\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+    ["cn\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"]
+  ],
+  
+  // Отключаем CSS ошибки для Tailwind директив
+  "css.validate": false,
+  "less.validate": false,
+  "scss.validate": false,
+  
+  // Включаем автодополнение для Tailwind
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  
+  // Форматирование
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  
+  // TypeScript настройки
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
